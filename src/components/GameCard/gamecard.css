@@ -1,0 +1,81 @@
+.proximos {
+    margin-top: 180px;
+    margin-bottom: 100px;
+}
+
+.proximos h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 120px;
+}
+
+.card-box {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    gap: 20px;
+}
+
+.card-box a {
+    text-decoration: none;
+
+}
+
+.jogo-card {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: var(--color-gray);
+}
+
+.text {
+    background-color: var(--color-gray);
+    border-radius: 10px;
+    padding: 15px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.text img {
+    width: 70px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.text p {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    .proximos h3 {
+        margin-top: 50px;
+        font-size: 20px;
+    }
+    .text {
+        gap: 10px;
+    }
+
+    .text h5 {
+        font-size: 12px;
+    }
+    
+    .text img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .jogo-card p {
+        font-size: 12px;
+    }
+}

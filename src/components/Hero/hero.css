@@ -1,0 +1,44 @@
+.hero {
+    position: relative;
+    width: 100%;
+    height: 700px;
+    background-image: url('../../assets/fifa_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.hero::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(141, 27, 61, 0.7);
+    z-index: 1;
+}
+
+.hero-image {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 28%;
+}
+
+.hero-image img {
+    width: 348px;
+    height: 414px;
+}
+
+@media (max-width: 768px) {
+    .hero{
+        height: 550px;
+    }
+    .hero-image img {
+        width: 200px;
+        height: 280px;
+    }
+}

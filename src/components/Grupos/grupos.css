@@ -1,0 +1,99 @@
+.grupos {
+    margin-top: 120px;
+}
+
+.grupos h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 80px;
+}
+
+.grupos-list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;    
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-gray);
+    width: 398px;
+    height: 380px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+}
+
+.card:hover{
+    border-color: #8D1B3DB2; /* vinho com 70% opacidade */
+    box-shadow:
+    0 0 6px #8D1B3D40,
+    0 0 12px #8D1B3D40,
+    0 0 20px #8D1B3D33;
+    transition: all 0.4s ease;
+ 
+}
+
+.card h4 {
+    margin-top: 10px;
+    font-size: 18px;
+    color: var(--color-black);
+    font-weight: 600;
+    padding: 20px;
+}
+
+.grupo-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card-list img {
+    width: 40px;
+    height: 30px;
+}
+
+.icons {
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.icons i {
+    padding: 20px;
+    font-size: 20px;
+    border: 2px solid var(--color-black);
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.icons i:hover {
+    background-color: var(--color-black);
+    color: var(--color-white);
+}
+
+
+@media (max-width: 768px) {
+    .card h4{
+        font-size: 20px;
+    }
+    .card {
+        transform: translateX(10%);
+        width: 300px;
+    }
+    .icons i {
+        padding: 10px;
+        font-size: 18px;
+    }
+}
