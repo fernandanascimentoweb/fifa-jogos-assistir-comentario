@@ -12,14 +12,14 @@
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 20px;    
+
 }
 
 .card {
     display: flex;
     flex-direction: column;
     background-color: var(--color-gray);
-    width: 398px;
+    width: 310px;
     height: 380px;
     border-radius: 20px;
     border: 2px solid transparent;
